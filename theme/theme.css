@@ -55,6 +55,14 @@
   --on-accent: var(--ground);
 }
 
+/* The community's own type, as the portal serves it (the AstroLog's copies of Cairo and Nunito, both OFL). */
+@font-face { font-family: "Cairo"; src: url("fonts/cairo-latin.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito-latin.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+/* The portal's leaf green (its globals.css on alfred/feels-like-home, Dec 17, 2026), for the rooms' icons. */
+:root { --leaf: #548442; --leaf-ink: #3f6b32; }
+:root[data-theme="dark"] { --leaf: #a3c592; --leaf-ink: #a3c592; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) { --leaf: #a3c592; --leaf-ink: #a3c592; } }
+
 /* The portal's bar, copied from its source (src/app/globals.css, .site-header to .room-icon) so the calendar reads
    as one of its rooms. --wash is the portal's own mix; the room icons take the accent where the portal's leaf green
    is not given here. */
