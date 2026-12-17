@@ -1,0 +1,29 @@
+# This calendar. The template's README says what each line does.
+[calendar]
+name = "Entheo Community Calendar"
+home = "Entheo Community"
+description = "Entheo Community's gatherings: weekly assemblies, ceremonies, teachings, walks and retreats, as its own events page lists them."
+base_url = "https://entheocommunity.github.io/calendar/"
+default_timezone = "America/New_York"
+id_domain = "entheocommunity.github.io"
+storage_prefix = "entheo-calendar-"
+language = "en"
+theme_key = ""
+join_note = "How to join each gathering, and how to register, is on <a href=\"https://www.entheo.community/events\">entheo.community/events</a>. This calendar copies the times and the words, never a meeting link."
+
+[window]
+past_days = 7
+future_days = 400
+
+[privacy]
+# Patterns (regular expressions) no event may carry, on top of the template's own: join links, passcodes,
+# email addresses and phone numbers are always refused.
+forbid = []
+
+[[links]]
+label = "Entheo Community's events page"
+href = "https://www.entheo.community/events"
+
+[[links]]
+label = "Entheo Community on GitHub"
+href = "https://entheocommunity.github.io/"

@@ -1,0 +1,19 @@
+# Where this calendar's events come from: Entheo Community's own public events page. The script finds the public
+# Google Calendar embedded on that page each time it runs, so no feed address is written here.
+#   python3 -I scripts/sync.py            shows what changed, as a diff of event files
+#   python3 -I scripts/sync.py --write    writes it; then check, look, and commit
+[[source]]
+name = "entheo-events"
+page = "https://www.entheo.community/events"
+calendar = "Entheo Community Members Calendar"
+uid_prefix = "entheo"
+style = "entheo"                 # Entheo's events open with "~ Title ~", the kind, a tagline and who it is for
+where = "city"                   # "online", or the city and state; never a street address
+where_default = "In person"
+more_url = "https://www.entheo.community/events"
+summary = "One of Entheo Community's gatherings. How to join is on its events page."
+tags = []
+presenters = true                # names only as Entheo's own events page lists them, and never at a private home
+paragraphs = 2
+# Never across: a private home (or who lives there), and the amounts in a ceremony's description.
+drop = ["(?i)\\bhome of\\b", "(?i)['’]s home\\b", "(?i)\\b\\d+\\s*[–-]?\\s*\\d*\\s*mg\\b"]

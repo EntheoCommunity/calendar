@@ -1,0 +1,11 @@
+/* The porch's own tones, taken by scripts/follow-porch.py from
+   https://raw.githubusercontent.com/EntheoCommunity/entheocommunity.github.io/main/src/data/site.ts
+   Do not edit by hand: run the script again. */
+:root {
+  --tone-primary: #853943;
+  --tone-deep: #721212;
+  --tone-mid: #a0201c;
+  --tone-tint: #f0ffeb;
+  --tone-on-dark: #d4bfbf;
+  --tone-on-dark-soft: #f9f9f9;
+}
