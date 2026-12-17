@@ -19,10 +19,4 @@ sync_key: k137b15ea
 
 For Entheo Community members and prospective members.
 
-With John Stamper (Presenter) and Moshe Jacobson (Host), as Entheo Community's events page lists it.
-
-What if the way we approach a psychedelic journey could also transform the way we experience art?
-
-In this talk, John Stamper will explore the striking parallels between psychedelic journeys and profound encounters with art, particularly film. John first encountered psychedelics shortly after turning 60, but by then he had already spent roughly four decades developing a deep relationship with art. When he began working with psychedelics, he recognized something familiar: the process of preparing for an experience, surrendering expectations, entering a largely preverbal and dreamlike state, and later discovering meaning through reflection closely resembled the way he had learned to engage deeply with art.
-
 Requested donation to participate: Optional donation for Entheo Community members; $20 for non-members

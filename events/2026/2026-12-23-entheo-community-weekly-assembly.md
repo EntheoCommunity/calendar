@@ -19,10 +19,4 @@ sync_key: k48e776d5
 
 For Entheo Community members and prospective members.
 
-With Moshe Jacobson, as Entheo Community's events page lists it.
-
-Join us every week for an intimate online gathering.
-
-The weekly assembly is a great place to meet other community members and ask questions, share experiences, or simply connect more deeply to other like-minded individuals.
-
 Requested donation to participate: $10 suggested for non-members

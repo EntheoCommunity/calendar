@@ -19,10 +19,4 @@ sync_key: kdd62881b
 
 For Entheo Community members and prospective members.
 
-With Da Vidya Blood, as Entheo Community's events page lists it.
-
-In this space you'll connect with others who enjoy exploring the Mystery revealed to us by our sacraments, and we hope you'll leave with an greater appreciation for the sacraments and the insights they bring us about the nature of Reality.
-
-Each gathering begins with a short pranayama (Vedic-breathing exercise) and a guided somatic meditation. This is followed by a reading (for inner contemplation), and finally an opportunity to share our insights and perspectives in the sharing portion, which is the central focus of the gathering.
-
 Requested donation to participate: $9 Prospective Members. By Donation for Members

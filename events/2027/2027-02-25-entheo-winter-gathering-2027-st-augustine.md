@@ -19,8 +19,4 @@ sync_key: k22a009aa
 
 For Entheo Community sacrament ministers only.
 
-** Includes sacrament, food, and accommodations for the weekend ** ** Only 10 spots available, please reserve yours before they're gone! **
-
-We will have two sacrament journeys, and each participant will contribute toward the shared experience in some way aligned with their personal gifts. Here are some examples to get you started. You may even choose more than one if you feel so inspired!
-
 Requested donation to participate: $397 base, or $597 supporter ticket with priority accommodation selection.
