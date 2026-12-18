@@ -15,4 +15,3 @@ source_note: "Entheo Community Members Calendar, the public Google Calendar on t
 sync: entheo-events
 sync_key: k93111035
 ---
-This event is a function of PsyAtlanta, the Atlanta psychedelic community which was founded by Moshe in 2015. The meeting is hosted by another community member and Moshe may or may not be in attendance.

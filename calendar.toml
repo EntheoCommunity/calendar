@@ -11,6 +11,17 @@ language = "en"
 theme_key = ""
 join_note = "How to join each gathering, and how to register, is on <a href=\"https://www.entheo.community/events\">entheo.community/events</a>. This calendar copies the times and the words, never a meeting link."
 
+[site]
+# How this calendar wears Entheo Community's portal: a small copy of its bar (theme/header.html), checked against the
+# live portal by scripts/porch-drift.py on every build; its tones followed by scripts/follow-porch.py (README.md).
+mode = "copy"
+porch = "https://entheocommunity.github.io/"
+short_name = "Entheo Calendar"
+# The calendar may be listed by search engines (Christopher W, Dec 18, 2026): it shows only gatherings the community
+# already publishes on its own events page, and being found is one more way to the meetings. The portal and the other
+# pages still ask not to be listed; the stewards are asked about both on their keys page. `index = false` takes it back.
+index = true
+
 [window]
 past_days = 7
 future_days = 400

@@ -18,10 +18,4 @@ sync_key: k11da5dfa
 
 For Entheo Community members only.
 
-With Moshe Jacobson, as Entheo Community's events page lists it.
-
-** DATES ARE SUBJECT TO CHANGE SLIGHTLY BASED ON FIREFLY BEHAVIOR **
-
-Come join us in the Great Smoky Mountains National Park for the annual Synchronous Fireflies event. We have secured a campsite in Elkmont campground to use as our base for the event. There are very limited slots because this is a very popular event, so we may not be able to accommodate all requests to join.
-
 Requested donation to participate: A donation to the church as you are able, is appreciated.

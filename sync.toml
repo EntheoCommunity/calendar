@@ -13,7 +13,7 @@ where_default = "In person"
 more_url = "https://www.entheo.community/events"
 summary = "One of Entheo Community's gatherings. How to join is on its events page."
 tags = []
-presenters = true                # names only as Entheo's own events page lists them, and never at a private home
-paragraphs = 2
+presenters = false               # no member's, minister's or presenter's name (Dec 17, 2026, evening)
+paragraphs = 0                   # the description's own paragraphs can name people: the kind, audience and tagline say enough
 # Never across: a private home (or who lives there), and the amounts in a ceremony's description.
-drop = ["(?i)\\bhome of\\b", "(?i)['’]s home\\b", "(?i)\\b\\d+\\s*[–-]?\\s*\\d*\\s*mg\\b"]
+drop = ["(?i)\\b(?:founded|hosted|led|presented|organi[sz]ed) by\\b", "(?i)\\bhome of\\b", "(?i)['’]s home\\b", "(?i)\\b\\d+\\s*[–-]?\\s*\\d*\\s*mg\\b"]

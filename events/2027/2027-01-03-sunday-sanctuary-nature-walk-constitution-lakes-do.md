@@ -19,10 +19,4 @@ sync_key: ke3f64b63
 
 For Entheo Community members and prospective members.
 
-With Moshe Jacobson, as Entheo Community's events page lists it.
-
-Get your body moving while you connect with nature and community.
-
-Feel free to microdose for this experience, but no heavy dosing please.
-
 Requested donation to participate: $10 optional for members

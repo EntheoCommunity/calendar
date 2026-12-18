@@ -17,9 +17,3 @@ sync_key: kca0d8fdc
 *Ceremony event by video.*
 
 For Entheo Community members and prospective members.
-
-With Tripp Aardema, as Entheo Community's events page lists it.
-
-The Entheogenic Vapor Meditation (Ceremony) is a Zoom gathering hosted in collaboration between ORG and Entheo Community.
-
-It offers a supportive space for people exploring entheogenic spirituality, whether they have substantial experience or are simply interested in observing responsible practice in a communal setting.
