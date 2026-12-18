@@ -90,8 +90,16 @@
 .room-link:hover { color: var(--ink); background: var(--wash); }
 :where(.cal-body) a.room-link.is-here { color: var(--accent-ink); background: var(--wash); text-decoration: underline;
   text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
-.room-icon { width: 1rem; height: 1rem; flex: none; color: var(--leaf, var(--accent)); }
-.room-link.is-here .room-icon { color: var(--accent); }
+/* The rooms' icons (Lucide, ISC: theme/icons/), drawn in the page's colour through a mask, as the portal's own are. */
+.room-icon { display: inline-block; width: 1rem; height: 1rem; flex: none; background-color: var(--leaf, var(--accent));
+  -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.room-link.is-here .room-icon { background-color: var(--accent); }
+.room-icon-questions { -webkit-mask-image: url("icons/questions.svg"); mask-image: url("icons/questions.svg"); }
+.room-icon-calendar { -webkit-mask-image: url("icons/calendar.svg"); mask-image: url("icons/calendar.svg"); }
+.room-icon-handbook { -webkit-mask-image: url("icons/handbook.svg"); mask-image: url("icons/handbook.svg"); }
+.room-icon-ask { -webkit-mask-image: url("icons/ask.svg"); mask-image: url("icons/ask.svg"); }
+.room-icon-leaf { -webkit-mask-image: url("icons/leaf.svg"); mask-image: url("icons/leaf.svg"); }
 .brand:focus-visible, .room-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 0.375rem; }
 /* On a phone the portal folds its rooms into a menu button; this copy, with no script of the portal's, lets them wrap. */
 @media (max-width: 40rem) { .brand-here { display: none; } .rooms-bar { margin-left: 0; } .room-link { padding: 0.3rem 0.5rem; } }
