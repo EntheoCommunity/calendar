@@ -331,6 +331,36 @@ class FindingAGathering(unittest.TestCase):
         self.assertNotIn('class="cal-find"', ev)  # an event's own page has nothing to search
 
 
+class LexisCorner(unittest.TestCase):
+    def build(self, change=lambda d: None):
+        with Calendar({"events/2026/2026-12-23-test.md": event()}) as d:
+            change(d)
+            with contextlib.redirect_stdout(io.StringIO()):
+                calgen.build(d, os.path.join(d, "dist"), dt.date(2026, 12, 17))
+            pages = {}
+            for f in ("index.html", "e/test-event/index.html", "404.html"):
+                with open(os.path.join(d, "dist", f)) as fh:
+                    pages[f] = fh.read()
+            return pages
+
+    def test_every_page_carries_it_once_from_this_address(self):
+        for name, page in self.build().items():
+            self.assertEqual(page.count('<div id="lexi" hidden>'), 1, name)  # hidden until its stylesheet shows it
+            self.assertEqual(page.count('<script src="/lexi/lexi.js" defer>'), 1, name)
+            self.assertLess(page.index('href="/lexi/lexi.css"'), page.index("</head>"), name)  # before the first paint
+            self.assertIn('<a href="/ask/" class="lexi-bud"', page, name)  # a link where there is no JavaScript
+
+    def test_the_page_says_what_it_keeps_and_sends(self):
+        for name in ("index.html", "e/test-event/index.html"):
+            page = self.build()[name]
+            self.assertIn("<code>lexi</code>", page)
+            self.assertNotIn("Nothing is sent anywhere", page)
+
+    def test_without_it_the_page_says_nothing_is_sent(self):
+        page = self.build(lambda d: os.rename(os.path.join(d, "theme", "remembers.html"), os.path.join(d, "aside.html")))["index.html"]
+        self.assertIn("Nothing is sent anywhere", page)
+
+
 class Payload(unittest.TestCase):
     def test_only_a_change_in_the_events_counts(self):
         a = {"calendar": {}, "events": [{"uid": "a", "title": "A", "next": [], "generated": 1}]}
