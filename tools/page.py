@@ -297,7 +297,8 @@ def write_site(root: str, out: str, cfg: dict, events: list, doc: dict, occ: lis
     nf = os.path.join(out, "404.html")
     calgen.write(nf, head(cfg, "Not here", cfg["description"], cfg["base_url"], cfg["base_url"], theme_head).replace(
         'href="theme/', f'href="{cfg["base_url"]}theme/').replace('href="calendar.css', f'href="{cfg["base_url"]}calendar.css') +
-        f'<body class="cal-body"><main id="main" class="cal"><h1>This page is not here.</h1><p><a href="{ESC(cfg["base_url"])}">{ESC(cfg["name"])}</a></p></main></body></html>\n')
+        f'<body class="cal-body"><main id="main" class="cal"><h1>This page is not here.</h1><p><a href="{ESC(cfg["base_url"])}">{ESC(cfg["name"])}</a></p></main>'
+        f'{fill(footer, {"base": cfg["base_url"], "name": ESC(cfg["name"]), "home": ESC(cfg["home"])})}</body></html>\n')
 
 
 def find_block(words: dict) -> str:
@@ -321,10 +322,15 @@ def remembers_block(cfg: dict, words: dict) -> str:
     if cfg.get("site", {}).get("mode") == "kit":
         extra += (" The bar at the top is this home's own: it keeps your light, motion and the like under this home's own "
                   "names, as every page here does, and the home's other pages list them in the cookie in their corner.")
+    # A home whose pages carry something of its own that keeps or sends anything says so in theme/remembers.html.
+    own = read_theme(cfg["_root"], "remembers.html").strip()
+    one, sent = ("The calendar keeps one thing, and only", "The calendar itself sends nothing anywhere.") if own else ("One thing, and only", "Nothing is sent anywhere.")
+    kinds = "no trackers and no cookies" if own else "no trackers, no forms and no cookies"
     return f"""<details class="cal-remembers">
 <summary>What this calendar remembers</summary>
-<p>One thing, and only on this device: whether you last chose the list or the month, under the name <code>{ESC(key)}</code> in this browser's own storage.{extra}</p>
-<p>Nothing is sent anywhere. Every file this page needs comes from this address: there are no trackers, no forms and no cookies.</p>
+<p>{one} on this device: whether you last chose the list or the month, under the name <code>{ESC(key)}</code> in this browser's own storage.{extra}</p>
+{own}
+<p>{sent} Every file this page needs comes from this address: there are {kinds}.</p>
 <p class="cal-gpc" hidden>This browser sends the Global Privacy Control signal, so this calendar keeps nothing at all.</p>
 <p><button type="button" class="cal-btn" data-forget hidden>Forget my choice</button> <span role="status" aria-live="polite" data-forget-status></span></p>
 </details>"""

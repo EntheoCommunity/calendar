@@ -105,3 +105,8 @@
 @media (max-width: 40rem) { .brand-here { display: none; } .rooms-bar { margin-left: 0; } .room-link { padding: 0.3rem 0.5rem; } }
 .cal .cal-intro { padding-top: 1.5rem; }
 .cal h1, .cal h2, .cal h3 { font-weight: 400; }
+
+/* L.E.X.I.'s corner (theme/footer.html) wears this calendar's own colours, which it finds by the same names, and its two
+   faces. The foot leaves room for it under the last line. */
+#lexi { --font-display: var(--font-heading); --font-sans: var(--font-body); --header-h: 4.5rem; }
+.cal-foot-in { padding-bottom: 6rem; }

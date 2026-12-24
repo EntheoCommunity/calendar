@@ -28,6 +28,13 @@ Copy an event file, give it a new `uid` and a new name (`events/2027/2027-01-14-
 then run `python3 -I tools/calgen.py check`. When the time or place of an event changes, raise its `sequence` by one,
 so calendar apps that already hold it update it. An event that ends for good moves to `events/retired/` with `git mv`.
 
+## L.E.X.I. in the corner
+
+Every page carries the helper's corner. Its files are the front site's own, at this same address (`/lexi/`), so it is changed
+there (`scripts/build-corner.mjs` in `entheocommunity.github.io`). Here it is three theme files: `theme/head.html` (its
+stylesheet), `theme/footer.html` (the bud and its script) and `theme/remembers.html` (what it keeps and sends, said on
+the page). Its colours are at the foot of `theme/theme.css`. Empty those three files to take it out.
+
 ## What this calendar never holds
 
 A meeting link, a passcode, a phone number, an email address, a private home's address. The build refuses them.
